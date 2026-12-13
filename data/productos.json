@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "nombre": "AMD Ryzen 5 5600",
+    "categoria": "Procesadores",
+    "precio": 2899,
+    "stock": 12,
+    "descripcion": "Procesador de 6 núcleos ideal para armar tu primer setup gamer con excelente rendimiento por su precio.",
+    "imagen": "img/ryzen5-5600.jpg",
+    "especificaciones": {
+      "Marca": "AMD",
+      "Núcleos": "6",
+      "Hilos": "12",
+      "Frecuencia base": "3.5 GHz",
+      "Frecuencia turbo": "4.4 GHz",
+      "Socket": "AM4",
+      "Caché": "35 MB",
+      "Consumo (TDP)": "65 W"
+    }
+  },
+  {
+    "id": 2,
+    "nombre": "Intel Core i5-12400F",
+    "categoria": "Procesadores",
+    "precio": 3199,
+    "stock": 10,
+    "descripcion": "Procesador de 12.ª generación con gran desempeño en juegos. Requiere tarjeta gráfica dedicada.",
+    "imagen": "img/i5-12400f.jpg",
+    "especificaciones": {
+      "Marca": "Intel",
+      "Núcleos": "6",
+      "Hilos": "12",
+      "Frecuencia base": "2.5 GHz",
+      "Frecuencia turbo": "4.4 GHz",
+      "Socket": "LGA 1700",
+      "Caché": "18 MB",
+      "Consumo (TDP)": "65 W"
+    }
+  },
+  {
+    "id": 3,
+    "nombre": "AMD Ryzen 7 5700X",
+    "categoria": "Procesadores",
+    "precio": 3999,
+    "stock": 8,
+    "descripcion": "Ocho núcleos para jugar, transmitir y editar sin que tu equipo se canse.",
+    "imagen": "img/ryzen7-5700x.jpg",
+    "especificaciones": {
+      "Marca": "AMD",
+      "Núcleos": "8",
+      "Hilos": "16",
+      "Frecuencia base": "3.4 GHz",
+      "Frecuencia turbo": "4.6 GHz",
+      "Socket": "AM4",
+      "Caché": "36 MB",
+      "Consumo (TDP)": "65 W"
+    }
+  },
+  {
+    "id": 4,
+    "nombre": "Intel Core i7-12700K",
+    "categoria": "Procesadores",
+    "precio": 6499,
+    "stock": 5,
+    "descripcion": "Procesador de alto rendimiento con núcleos de potencia y eficiencia, desbloqueado para overclock.",
+    "imagen": "img/i7-12700k.jpg",
+    "especificaciones": {
+      "Marca": "Intel",
+      "Núcleos": "12 (8P + 4E)",
+      "Hilos": "20",
+      "Frecuencia base": "3.6 GHz",
+      "Frecuencia turbo": "5.0 GHz",
+      "Socket": "LGA 1700",
+      "Caché": "25 MB",
+      "Consumo (TDP)": "125 W"
+    }
+  },
+  {
+    "id": 5,
+    "nombre": "AMD Ryzen 7 7700",
+    "categoria": "Procesadores",
+    "precio": 6299,
+    "stock": 6,
+    "descripcion": "Plataforma moderna AM5 con soporte para memoria DDR5 y un rendimiento excelente.",
+    "imagen": "img/ryzen7-7700.jpg",
+    "especificaciones": {
+      "Marca": "AMD",
+      "Núcleos": "8",
+      "Hilos": "16",
+      "Frecuencia base": "3.8 GHz",
+      "Frecuencia turbo": "5.3 GHz",
+      "Socket": "AM5",
+      "Caché": "40 MB",
+      "Consumo (TDP)": "65 W"
+    }
+  },
+  {
+    "id": 6,
+    "nombre": "NVIDIA GeForce RTX 3060 12 GB",
+    "categoria": "Tarjetas gráficas",
+    "precio": 6799,
+    "stock": 7,
+    "descripcion": "Tarjeta gráfica con mucha memoria para jugar en 1080p con detalles altos.",
+    "imagen": "img/rtx3060.jpg",
+    "especificaciones": {
+      "Marca": "NVIDIA",
+      "Memoria": "12 GB",
+      "Tipo de memoria": "GDDR6",
+      "Bus de memoria": "192 bits",
+      "Salidas de video": "HDMI 2.1 y DisplayPort 1.4a",
+      "Consumo": "170 W",
+      "Conector de energía": "1 x 8 pines",
+      "Interfaz": "PCIe 4.0 x16"
+    }
+  },
+  {
+    "id": 7,
+    "nombre": "NVIDIA GeForce RTX 4060 8 GB",
+    "categoria": "Tarjetas gráficas",
+    "precio": 7499,
+    "stock": 9,
+    "descripcion": "Gráficos modernos con DLSS 3 y bajo consumo de energía para jugar en 1080p.",
+    "imagen": "img/rtx4060.jpg",
+    "especificaciones": {
+      "Marca": "NVIDIA",
+      "Memoria": "8 GB",
+      "Tipo de memoria": "GDDR6",
+      "Bus de memoria": "128 bits",
+      "Salidas de video": "HDMI 2.1a y 3 DisplayPort 1.4a",
+      "Consumo": "115 W",
+      "Conector de energía": "1 x 8 pines",
+      "Interfaz": "PCIe 4.0 x8"
+    }
+  },
+  {
+    "id": 8,
+    "nombre": "NVIDIA GeForce RTX 4070 12 GB",
+    "categoria": "Tarjetas gráficas",
+    "precio": 13999,
+    "stock": 4,
+    "descripcion": "Potencia de sobra para jugar en 1440p con ray tracing y DLSS 3.",
+    "imagen": "img/rtx4070.jpg",
+    "especificaciones": {
+      "Marca": "NVIDIA",
+      "Memoria": "12 GB",
+      "Tipo de memoria": "GDDR6X",
+      "Bus de memoria": "192 bits",
+      "Salidas de video": "HDMI 2.1a y 3 DisplayPort 1.4a",
+      "Consumo": "200 W",
+      "Conector de energía": "1 x 16 pines",
+      "Interfaz": "PCIe 4.0 x16"
+    }
+  },
+  {
+    "id": 9,
+    "nombre": "AMD Radeon RX 7600 8 GB",
+    "categoria": "Tarjetas gráficas",
+    "precio": 5999,
+    "stock": 8,
+    "descripcion": "Opción accesible para jugar en 1080p con tecnología AMD FSR.",
+    "imagen": "img/rx7600.jpg",
+    "especificaciones": {
+      "Marca": "AMD",
+      "Memoria": "8 GB",
+      "Tipo de memoria": "GDDR6",
+      "Bus de memoria": "128 bits",
+      "Salidas de video": "HDMI 2.1 y 3 DisplayPort 2.1",
+      "Consumo": "165 W",
+      "Conector de energía": "1 x 8 pines",
+      "Interfaz": "PCIe 4.0 x8"
+    }
+  },
+  {
+    "id": 10,
+    "nombre": "AMD Radeon RX 7800 XT 16 GB",
+    "categoria": "Tarjetas gráficas",
+    "precio": 10999,
+    "stock": 3,
+    "descripcion": "Mucha memoria y gran rendimiento para jugar en 1440p con todo al máximo.",
+    "imagen": "img/rx7800xt.jpg",
+    "especificaciones": {
+      "Marca": "AMD",
+      "Memoria": "16 GB",
+      "Tipo de memoria": "GDDR6",
+      "Bus de memoria": "256 bits",
+      "Salidas de video": "HDMI 2.1 y 3 DisplayPort 2.1",
+      "Consumo": "263 W",
+      "Conector de energía": "2 x 8 pines",
+      "Interfaz": "PCIe 4.0 x16"
+    }
+  },
+  {
+    "id": 11,
+    "nombre": "Teclado mecánico Redragon Kumara K552",
+    "categoria": "Periféricos",
+    "precio": 749,
+    "stock": 15,
+    "descripcion": "Teclado compacto sin teclado numérico, resistente y con iluminación RGB.",
+    "imagen": "img/teclado-k552.jpg",
+    "especificaciones": {
+      "Marca": "Redragon",
+      "Tipo": "Mecánico",
+      "Switches": "Outemu Blue",
+      "Formato": "TKL (87 teclas)",
+      "Iluminación": "RGB",
+      "Conexión": "USB con cable",
+      "Longitud del cable": "1.8 m",
+      "Compatibilidad": "Windows y Mac"
+    }
+  },
+  {
+    "id": 12,
+    "nombre": "Mouse Logitech G203 Lightsync",
+    "categoria": "Periféricos",
+    "precio": 499,
+    "stock": 20,
+    "descripcion": "Mouse gamer ligero, preciso y con iluminación RGB personalizable.",
+    "imagen": "img/mouse-g203.jpg",
+    "especificaciones": {
+      "Marca": "Logitech",
+      "Tipo": "Óptico",
+      "Sensor": "Gaming",
+      "Resolución (DPI)": "Hasta 8,000",
+      "Botones": "6 programables",
+      "Iluminación": "RGB Lightsync",
+      "Conexión": "USB con cable",
+      "Peso": "85 g"
+    }
+  },
+  {
+    "id": 13,
+    "nombre": "Audífonos gamer HyperX Cloud Stinger 2",
+    "categoria": "Periféricos",
+    "precio": 1199,
+    "stock": 11,
+    "descripcion": "Audífonos cómodos con micrófono para jugar y platicar con tu equipo.",
+    "imagen": "img/audifonos-hyperx.jpg",
+    "especificaciones": {
+      "Marca": "HyperX",
+      "Tipo": "Over-ear",
+      "Drivers": "50 mm",
+      "Micrófono": "Giratorio con cancelación de ruido",
+      "Conexión": "Jack 3.5 mm",
+      "Respuesta de frecuencia": "10 Hz - 20 kHz",
+      "Almohadillas": "Espuma viscoelástica",
+      "Compatibilidad": "PC, consolas y celular"
+    }
+  },
+  {
+    "id": 14,
+    "nombre": "Monitor gamer MSI G244F 24\"",
+    "categoria": "Periféricos",
+    "precio": 2899,
+    "stock": 6,
+    "descripcion": "Monitor de alta tasa de refresco para ver cada movimiento con fluidez.",
+    "imagen": "img/monitor-msi.jpg",
+    "especificaciones": {
+      "Marca": "MSI",
+      "Tamaño": "24 pulgadas",
+      "Resolución": "1920 x 1080 (Full HD)",
+      "Tasa de refresco": "170 Hz",
+      "Tiempo de respuesta": "1 ms",
+      "Tipo de panel": "IPS",
+      "Puertos": "HDMI y DisplayPort",
+      "Sincronización adaptativa": "Sí (Adaptive-Sync)"
+    }
+  },
+  {
+    "id": 15,
+    "nombre": "Mousepad gamer XL Redragon",
+    "categoria": "Periféricos",
+    "precio": 399,
+    "stock": 25,
+    "descripcion": "Superficie amplia para el mouse y el teclado, con base antiderrapante.",
+    "imagen": "img/mousepad-xl.jpg",
+    "especificaciones": {
+      "Marca": "Redragon",
+      "Tamaño": "900 x 400 mm",
+      "Grosor": "3 mm",
+      "Superficie": "Tela de microfibra",
+      "Base": "Hule antiderrapante",
+      "Bordes": "Cosidos",
+      "Compatibilidad": "Mouse óptico y láser",
+      "Color": "Negro"
+    }
+  },
+  {
+    "id": 16,
+    "nombre": "SSD Kingston NV2 1 TB NVMe",
+    "categoria": "Almacenamiento",
+    "precio": 1099,
+    "stock": 14,
+    "descripcion": "Unidad de estado sólido NVMe rápida para que tu equipo y tus juegos carguen en segundos.",
+    "imagen": "img/ssd-nv2.jpg",
+    "especificaciones": {
+      "Marca": "Kingston",
+      "Capacidad": "1 TB",
+      "Interfaz": "PCIe 4.0 x4 NVMe",
+      "Formato": "M.2 2280",
+      "Velocidad de lectura": "Hasta 3,500 MB/s",
+      "Velocidad de escritura": "Hasta 2,800 MB/s",
+      "Resistencia": "320 TBW",
+      "Garantía": "3 años"
+    }
+  },
+  {
+    "id": 17,
+    "nombre": "SSD WD Blue SN580 1 TB NVMe",
+    "categoria": "Almacenamiento",
+    "precio": 1299,
+    "stock": 9,
+    "descripcion": "SSD NVMe de gran velocidad y eficiencia para tu PC o laptop.",
+    "imagen": "img/ssd-sn580.jpg",
+    "especificaciones": {
+      "Marca": "Western Digital",
+      "Capacidad": "1 TB",
+      "Interfaz": "PCIe 4.0 x4 NVMe",
+      "Formato": "M.2 2280",
+      "Velocidad de lectura": "Hasta 4,150 MB/s",
+      "Velocidad de escritura": "Hasta 4,150 MB/s",
+      "Resistencia": "600 TBW",
+      "Garantía": "5 años"
+    }
+  },
+  {
+    "id": 18,
+    "nombre": "SSD Kingston A400 480 GB SATA",
+    "categoria": "Almacenamiento",
+    "precio": 549,
+    "stock": 18,
+    "descripcion": "La forma más económica de darle vida nueva a una computadora lenta.",
+    "imagen": "img/ssd-a400.jpg",
+    "especificaciones": {
+      "Marca": "Kingston",
+      "Capacidad": "480 GB",
+      "Interfaz": "SATA III 6 Gb/s",
+      "Formato": "2.5 pulgadas",
+      "Velocidad de lectura": "Hasta 500 MB/s",
+      "Velocidad de escritura": "Hasta 450 MB/s",
+      "Resistencia": "100 TBW",
+      "Garantía": "3 años"
+    }
+  },
+  {
+    "id": 19,
+    "nombre": "Disco duro Seagate Barracuda 2 TB",
+    "categoria": "Almacenamiento",
+    "precio": 1099,
+    "stock": 10,
+    "descripcion": "Disco duro interno de gran capacidad para guardar juegos, videos y archivos.",
+    "imagen": "img/hdd-barracuda.jpg",
+    "especificaciones": {
+      "Marca": "Seagate",
+      "Capacidad": "2 TB",
+      "Velocidad de rotación": "7,200 RPM",
+      "Caché": "256 MB",
+      "Interfaz": "SATA III 6 Gb/s",
+      "Formato": "3.5 pulgadas",
+      "Uso recomendado": "PC de escritorio",
+      "Garantía": "2 años"
+    }
+  },
+  {
+    "id": 20,
+    "nombre": "Disco duro externo WD Elements 1 TB",
+    "categoria": "Almacenamiento",
+    "precio": 1099,
+    "stock": 13,
+    "descripcion": "Disco portátil para llevar tus archivos a todos lados. Solo conéctalo y úsalo.",
+    "imagen": "img/hdd-externo.jpg",
+    "especificaciones": {
+      "Marca": "Western Digital",
+      "Capacidad": "1 TB",
+      "Interfaz": "USB 3.0",
+      "Formato": "2.5 pulgadas portátil",
+      "Alimentación": "Por USB (sin fuente externa)",
+      "Compatibilidad": "Windows",
+      "Instalación": "Conectar y usar",
+      "Garantía": "2 años"
+    }
+  }
+]
